@@ -145,7 +145,10 @@ article h2, .paper-title {
   letter-spacing: normal;
 }
 
-.paper-list { list-style: none; padding: 0; }
+.year-index { max-width: 28rem; margin-bottom: 2rem; }
+.year-index a { flex-basis: 8rem; text-decoration: underline; }
+.paper-list { margin: 0; padding-inline-start: 2rem; }
+.paper-list li::marker { font-variant-numeric: tabular-nums; }
 .venue, .authors, .full-list { font-size: .9375rem; }
 .venue, .authors { color: var(--muted); }
 .venue { margin-bottom: .1rem; }
